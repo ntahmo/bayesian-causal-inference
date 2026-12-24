@@ -1,0 +1,17 @@
+"specification","horizon","approach","previous","current","Freq"
+"core",2,"joint","0","0",200
+"core",2,"joint","1","0",100
+"core",2,"joint","0","1",148
+"core",2,"joint","1","1",177
+"core",2,"sequential","0","0",200
+"core",2,"sequential","1","0",100
+"core",2,"sequential","0","1",148
+"core",2,"sequential","1","1",177
+"expanded",2,"joint","0","0",200
+"expanded",2,"joint","1","0",100
+"expanded",2,"joint","0","1",148
+"expanded",2,"joint","1","1",177
+"expanded",2,"sequential","0","0",200
+"expanded",2,"sequential","1","0",100
+"expanded",2,"sequential","0","1",148
+"expanded",2,"sequential","1","1",177

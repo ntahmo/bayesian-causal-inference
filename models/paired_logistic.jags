@@ -1,0 +1,15 @@
+model {
+  for (i in 1:nR) {
+    R[i] ~ dbern(pR[i])
+    logit(pR[i]) <- inprod(XR[i,], betaR[])
+  }
+  for (i in 1:nA) {
+    A[i] ~ dbern(pA[i])
+    logit(pA[i]) <- inprod(XA[i,], betaA[])
+  }
+  # JAGS uses precision, not variance: intercept SD 5, slopes SD 1.
+  betaR[1] ~ dnorm(0, 0.04)
+  betaA[1] ~ dnorm(0, 0.04)
+  for (j in 2:pRcols) { betaR[j] ~ dnorm(0, 1) }
+  for (j in 2:pAcols) { betaA[j] ~ dnorm(0, 1) }
+}

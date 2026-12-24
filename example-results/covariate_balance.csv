@@ -1,0 +1,424 @@
+"specification","horizon","approach","period","weight","covariate","abs_smd"
+"core",1,"baseline",0,"unweighted","age",0.427842272751508
+"core",1,"baseline",0,"unweighted","stiYes",0.1923430931196
+"core",1,"baseline",0,"unweighted","regionRegion B",0.206486582389993
+"core",1,"baseline",0,"unweighted","regionRegion C",0.127942605162132
+"core",1,"baseline",0,"unweighted","programProgram B",0.22894860096186
+"core",1,"baseline",0,"unweighted","programProgram C",0.0907301884936403
+"core",1,"baseline",0,"unweighted","programProgram D",0.0883007874897988
+"core",1,"baseline",0,"unweighted","national_vs",0.0730754900662913
+"core",1,"baseline",0,"unweighted","regional_vs",0.128025483363319
+"core",1,"baseline",0,"raw","age",0.0285760446558579
+"core",1,"baseline",0,"raw","stiYes",0.0369718590925017
+"core",1,"baseline",0,"raw","regionRegion B",0.0359067523482033
+"core",1,"baseline",0,"raw","regionRegion C",0.0423599341786808
+"core",1,"baseline",0,"raw","programProgram B",0.00637427594690716
+"core",1,"baseline",0,"raw","programProgram C",0.0265257048812373
+"core",1,"baseline",0,"raw","programProgram D",0.0153402086177018
+"core",1,"baseline",0,"raw","national_vs",0.0703299110203111
+"core",1,"baseline",0,"raw","regional_vs",0.00188625105133653
+"core",1,"baseline",0,"p99","age",0.0191168385420054
+"core",1,"baseline",0,"p99","stiYes",0.0488153614260861
+"core",1,"baseline",0,"p99","regionRegion B",0.0270743526317557
+"core",1,"baseline",0,"p99","regionRegion C",0.0379250816068046
+"core",1,"baseline",0,"p99","programProgram B",0.0169788930047686
+"core",1,"baseline",0,"p99","programProgram C",0.0295294407611853
+"core",1,"baseline",0,"p99","programProgram D",0.0115097713447228
+"core",1,"baseline",0,"p99","national_vs",0.0686979704597456
+"core",1,"baseline",0,"p99","regional_vs",0.00383467084159996
+"core",2,"joint",0,"unweighted","age",0.427842272751508
+"core",2,"joint",0,"unweighted","stiYes",0.1923430931196
+"core",2,"joint",0,"unweighted","regionRegion B",0.206486582389993
+"core",2,"joint",0,"unweighted","regionRegion C",0.127942605162132
+"core",2,"joint",0,"unweighted","programProgram B",0.22894860096186
+"core",2,"joint",0,"unweighted","programProgram C",0.0907301884936403
+"core",2,"joint",0,"unweighted","programProgram D",0.0883007874897988
+"core",2,"joint",0,"unweighted","national_vs",0.0730754900662913
+"core",2,"joint",0,"unweighted","regional_vs",0.128025483363319
+"core",2,"joint",0,"raw","age",0.0285760446558579
+"core",2,"joint",0,"raw","stiYes",0.0369718590925017
+"core",2,"joint",0,"raw","regionRegion B",0.0359067523482033
+"core",2,"joint",0,"raw","regionRegion C",0.0423599341786808
+"core",2,"joint",0,"raw","programProgram B",0.00637427594690716
+"core",2,"joint",0,"raw","programProgram C",0.0265257048812373
+"core",2,"joint",0,"raw","programProgram D",0.0153402086177018
+"core",2,"joint",0,"raw","national_vs",0.0703299110203111
+"core",2,"joint",0,"raw","regional_vs",0.00188625105133653
+"core",2,"joint",0,"p99","age",0.0191168385420054
+"core",2,"joint",0,"p99","stiYes",0.0488153614260861
+"core",2,"joint",0,"p99","regionRegion B",0.0270743526317557
+"core",2,"joint",0,"p99","regionRegion C",0.0379250816068046
+"core",2,"joint",0,"p99","programProgram B",0.0169788930047686
+"core",2,"joint",0,"p99","programProgram C",0.0295294407611853
+"core",2,"joint",0,"p99","programProgram D",0.0115097713447228
+"core",2,"joint",0,"p99","national_vs",0.0686979704597456
+"core",2,"joint",0,"p99","regional_vs",0.00383467084159996
+"core",2,"joint",1,"unweighted","A0",0.435036885663418
+"core",2,"joint",1,"unweighted","age",0.034656801620171
+"core",2,"joint",1,"unweighted","stiYes",0.10624910488664
+"core",2,"joint",1,"unweighted","regionRegion B",0.0381758987123043
+"core",2,"joint",1,"unweighted","regionRegion C",0.0673747955540381
+"core",2,"joint",1,"unweighted","programProgram B",0.179298071751609
+"core",2,"joint",1,"unweighted","programProgram C",0.121019179522443
+"core",2,"joint",1,"unweighted","programProgram D",0.0690644411864884
+"core",2,"joint",1,"unweighted","national_vs",0.00134060762104446
+"core",2,"joint",1,"unweighted","regional_vs",0.0299321843170801
+"core",2,"joint",1,"unweighted","sti_t1Yes",0.473955211935746
+"core",2,"joint",1,"unweighted","national_vs_t1",0.00134060762104446
+"core",2,"joint",1,"unweighted","regional_vs_t1",0.0299321843170801
+"core",2,"joint",1,"raw","A0",0.404453705737086
+"core",2,"joint",1,"raw","age",0.0470509974069651
+"core",2,"joint",1,"raw","stiYes",0.0168229865735103
+"core",2,"joint",1,"raw","regionRegion B",0.0174990721401094
+"core",2,"joint",1,"raw","regionRegion C",0.0363653838613196
+"core",2,"joint",1,"raw","programProgram B",0.0205407378819714
+"core",2,"joint",1,"raw","programProgram C",0.0052692811049612
+"core",2,"joint",1,"raw","programProgram D",0.0297286763973336
+"core",2,"joint",1,"raw","national_vs",0.0472790813335288
+"core",2,"joint",1,"raw","regional_vs",0.0120440730112239
+"core",2,"joint",1,"raw","sti_t1Yes",0.0865292546943868
+"core",2,"joint",1,"raw","national_vs_t1",0.047279081333532
+"core",2,"joint",1,"raw","regional_vs_t1",0.0120440730112239
+"core",2,"joint",1,"p99","A0",0.416728761276096
+"core",2,"joint",1,"p99","age",0.0360084540010897
+"core",2,"joint",1,"p99","stiYes",0.0214667691694186
+"core",2,"joint",1,"p99","regionRegion B",0.012637747537261
+"core",2,"joint",1,"p99","regionRegion C",0.0227544056798483
+"core",2,"joint",1,"p99","programProgram B",0.0287520386766549
+"core",2,"joint",1,"p99","programProgram C",0.00742634079419445
+"core",2,"joint",1,"p99","programProgram D",0.0282987694589104
+"core",2,"joint",1,"p99","national_vs",0.0578233437691162
+"core",2,"joint",1,"p99","regional_vs",0.0135720788269406
+"core",2,"joint",1,"p99","sti_t1Yes",0.100112838151523
+"core",2,"joint",1,"p99","national_vs_t1",0.0578233437691162
+"core",2,"joint",1,"p99","regional_vs_t1",0.0135720788269406
+"core",2,"sequential",0,"unweighted","age",0.427842272751508
+"core",2,"sequential",0,"unweighted","stiYes",0.1923430931196
+"core",2,"sequential",0,"unweighted","regionRegion B",0.206486582389993
+"core",2,"sequential",0,"unweighted","regionRegion C",0.127942605162132
+"core",2,"sequential",0,"unweighted","programProgram B",0.22894860096186
+"core",2,"sequential",0,"unweighted","programProgram C",0.0907301884936403
+"core",2,"sequential",0,"unweighted","programProgram D",0.0883007874897988
+"core",2,"sequential",0,"unweighted","national_vs",0.0730754900662913
+"core",2,"sequential",0,"unweighted","regional_vs",0.128025483363319
+"core",2,"sequential",0,"raw","age",0.0285760446558579
+"core",2,"sequential",0,"raw","stiYes",0.0369718590925017
+"core",2,"sequential",0,"raw","regionRegion B",0.0359067523482033
+"core",2,"sequential",0,"raw","regionRegion C",0.0423599341786808
+"core",2,"sequential",0,"raw","programProgram B",0.00637427594690716
+"core",2,"sequential",0,"raw","programProgram C",0.0265257048812373
+"core",2,"sequential",0,"raw","programProgram D",0.0153402086177018
+"core",2,"sequential",0,"raw","national_vs",0.0703299110203111
+"core",2,"sequential",0,"raw","regional_vs",0.00188625105133653
+"core",2,"sequential",0,"p99","age",0.0191168385420054
+"core",2,"sequential",0,"p99","stiYes",0.0488153614260861
+"core",2,"sequential",0,"p99","regionRegion B",0.0270743526317557
+"core",2,"sequential",0,"p99","regionRegion C",0.0379250816068046
+"core",2,"sequential",0,"p99","programProgram B",0.0169788930047686
+"core",2,"sequential",0,"p99","programProgram C",0.0295294407611853
+"core",2,"sequential",0,"p99","programProgram D",0.0115097713447228
+"core",2,"sequential",0,"p99","national_vs",0.0686979704597456
+"core",2,"sequential",0,"p99","regional_vs",0.00383467084159996
+"core",2,"sequential",1,"unweighted","A0",0.435036885663418
+"core",2,"sequential",1,"unweighted","age",0.034656801620171
+"core",2,"sequential",1,"unweighted","stiYes",0.10624910488664
+"core",2,"sequential",1,"unweighted","regionRegion B",0.0381758987123043
+"core",2,"sequential",1,"unweighted","regionRegion C",0.0673747955540381
+"core",2,"sequential",1,"unweighted","programProgram B",0.179298071751609
+"core",2,"sequential",1,"unweighted","programProgram C",0.121019179522443
+"core",2,"sequential",1,"unweighted","programProgram D",0.0690644411864884
+"core",2,"sequential",1,"unweighted","national_vs",0.00134060762104446
+"core",2,"sequential",1,"unweighted","regional_vs",0.0299321843170801
+"core",2,"sequential",1,"unweighted","sti_t1Yes",0.473955211935746
+"core",2,"sequential",1,"unweighted","national_vs_t1",0.00134060762104446
+"core",2,"sequential",1,"unweighted","regional_vs_t1",0.0299321843170801
+"core",2,"sequential",1,"raw","A0",0.360799069885488
+"core",2,"sequential",1,"raw","age",0.0521926549634748
+"core",2,"sequential",1,"raw","stiYes",0.0119509564457345
+"core",2,"sequential",1,"raw","regionRegion B",0.0158606963660927
+"core",2,"sequential",1,"raw","regionRegion C",0.0261118140478161
+"core",2,"sequential",1,"raw","programProgram B",0.0346273447905324
+"core",2,"sequential",1,"raw","programProgram C",0.0236238868771291
+"core",2,"sequential",1,"raw","programProgram D",0.00648719306501564
+"core",2,"sequential",1,"raw","national_vs",0.0273764926814884
+"core",2,"sequential",1,"raw","regional_vs",0.00451569463089076
+"core",2,"sequential",1,"raw","sti_t1Yes",0.0773640365022052
+"core",2,"sequential",1,"raw","national_vs_t1",0.0273764926814852
+"core",2,"sequential",1,"raw","regional_vs_t1",0.00451569463089155
+"core",2,"sequential",1,"p99","A0",0.373412006644974
+"core",2,"sequential",1,"p99","age",0.0395196503530798
+"core",2,"sequential",1,"p99","stiYes",0.0145030929525777
+"core",2,"sequential",1,"p99","regionRegion B",0.00993021301298477
+"core",2,"sequential",1,"p99","regionRegion C",0.0119391512225067
+"core",2,"sequential",1,"p99","programProgram B",0.0420046139552088
+"core",2,"sequential",1,"p99","programProgram C",0.0240475634632635
+"core",2,"sequential",1,"p99","programProgram D",0.00642518112885288
+"core",2,"sequential",1,"p99","national_vs",0.0395038771436483
+"core",2,"sequential",1,"p99","regional_vs",0.000937536534022727
+"core",2,"sequential",1,"p99","sti_t1Yes",0.0913958373970888
+"core",2,"sequential",1,"p99","national_vs_t1",0.0395038771436451
+"core",2,"sequential",1,"p99","regional_vs_t1",0.000937536534022727
+"expanded",1,"baseline",0,"unweighted","age",0.427842272751508
+"expanded",1,"baseline",0,"unweighted","stiYes",0.1923430931196
+"expanded",1,"baseline",0,"unweighted","regionRegion B",0.206486582389993
+"expanded",1,"baseline",0,"unweighted","regionRegion C",0.127942605162132
+"expanded",1,"baseline",0,"unweighted","programProgram B",0.22894860096186
+"expanded",1,"baseline",0,"unweighted","programProgram C",0.0907301884936403
+"expanded",1,"baseline",0,"unweighted","programProgram D",0.0883007874897988
+"expanded",1,"baseline",0,"unweighted","national_vs",0.0730754900662913
+"expanded",1,"baseline",0,"unweighted","regional_vs",0.128025483363319
+"expanded",1,"baseline",0,"unweighted","testing_frequencyRepeat",0.215173231327331
+"expanded",1,"baseline",0,"unweighted","peer_educationYes",0.106485683580029
+"expanded",1,"baseline",0,"unweighted","counsellingYes",0.114677615306433
+"expanded",1,"baseline",0,"unweighted","sti_treatmentYes",0.0259318461905719
+"expanded",1,"baseline",0,"unweighted","prepYes",0.0053123350064248
+"expanded",1,"baseline",0,"raw","age",0.0277859466360157
+"expanded",1,"baseline",0,"raw","stiYes",0.0276740815751484
+"expanded",1,"baseline",0,"raw","regionRegion B",0.0416041883314058
+"expanded",1,"baseline",0,"raw","regionRegion C",0.0317913985232331
+"expanded",1,"baseline",0,"raw","programProgram B",0.0238479440906465
+"expanded",1,"baseline",0,"raw","programProgram C",0.0420974913192777
+"expanded",1,"baseline",0,"raw","programProgram D",0.0160035996356587
+"expanded",1,"baseline",0,"raw","national_vs",0.0573144934695368
+"expanded",1,"baseline",0,"raw","regional_vs",0.00877231698250173
+"expanded",1,"baseline",0,"raw","testing_frequencyRepeat",0.0225203370945978
+"expanded",1,"baseline",0,"raw","peer_educationYes",0.0199018273679698
+"expanded",1,"baseline",0,"raw","counsellingYes",0.0363277541371815
+"expanded",1,"baseline",0,"raw","sti_treatmentYes",0.0308397794701385
+"expanded",1,"baseline",0,"raw","prepYes",0.000657295851252091
+"expanded",1,"baseline",0,"p99","age",0.00910775225101754
+"expanded",1,"baseline",0,"p99","stiYes",0.0463238708018841
+"expanded",1,"baseline",0,"p99","regionRegion B",0.0251642711896927
+"expanded",1,"baseline",0,"p99","regionRegion C",0.0244378497947577
+"expanded",1,"baseline",0,"p99","programProgram B",0.0372958172211824
+"expanded",1,"baseline",0,"p99","programProgram C",0.0457838046449625
+"expanded",1,"baseline",0,"p99","programProgram D",0.00915494801649147
+"expanded",1,"baseline",0,"p99","national_vs",0.0547241080641981
+"expanded",1,"baseline",0,"p99","regional_vs",0.00180279267547722
+"expanded",1,"baseline",0,"p99","testing_frequencyRepeat",0.0108799618868547
+"expanded",1,"baseline",0,"p99","peer_educationYes",0.0129758729655773
+"expanded",1,"baseline",0,"p99","counsellingYes",0.0369182265061169
+"expanded",1,"baseline",0,"p99","sti_treatmentYes",0.0284420507694898
+"expanded",1,"baseline",0,"p99","prepYes",0.00906553763126684
+"expanded",2,"joint",0,"unweighted","age",0.427842272751508
+"expanded",2,"joint",0,"unweighted","stiYes",0.1923430931196
+"expanded",2,"joint",0,"unweighted","regionRegion B",0.206486582389993
+"expanded",2,"joint",0,"unweighted","regionRegion C",0.127942605162132
+"expanded",2,"joint",0,"unweighted","programProgram B",0.22894860096186
+"expanded",2,"joint",0,"unweighted","programProgram C",0.0907301884936403
+"expanded",2,"joint",0,"unweighted","programProgram D",0.0883007874897988
+"expanded",2,"joint",0,"unweighted","national_vs",0.0730754900662913
+"expanded",2,"joint",0,"unweighted","regional_vs",0.128025483363319
+"expanded",2,"joint",0,"unweighted","testing_frequencyRepeat",0.215173231327331
+"expanded",2,"joint",0,"unweighted","peer_educationYes",0.106485683580029
+"expanded",2,"joint",0,"unweighted","counsellingYes",0.114677615306433
+"expanded",2,"joint",0,"unweighted","sti_treatmentYes",0.0259318461905719
+"expanded",2,"joint",0,"unweighted","prepYes",0.0053123350064248
+"expanded",2,"joint",0,"raw","age",0.0277859466360157
+"expanded",2,"joint",0,"raw","stiYes",0.0276740815751484
+"expanded",2,"joint",0,"raw","regionRegion B",0.0416041883314058
+"expanded",2,"joint",0,"raw","regionRegion C",0.0317913985232331
+"expanded",2,"joint",0,"raw","programProgram B",0.0238479440906465
+"expanded",2,"joint",0,"raw","programProgram C",0.0420974913192777
+"expanded",2,"joint",0,"raw","programProgram D",0.0160035996356587
+"expanded",2,"joint",0,"raw","national_vs",0.0573144934695368
+"expanded",2,"joint",0,"raw","regional_vs",0.00877231698250173
+"expanded",2,"joint",0,"raw","testing_frequencyRepeat",0.0225203370945978
+"expanded",2,"joint",0,"raw","peer_educationYes",0.0199018273679698
+"expanded",2,"joint",0,"raw","counsellingYes",0.0363277541371815
+"expanded",2,"joint",0,"raw","sti_treatmentYes",0.0308397794701385
+"expanded",2,"joint",0,"raw","prepYes",0.000657295851252091
+"expanded",2,"joint",0,"p99","age",0.00910775225101754
+"expanded",2,"joint",0,"p99","stiYes",0.0463238708018841
+"expanded",2,"joint",0,"p99","regionRegion B",0.0251642711896927
+"expanded",2,"joint",0,"p99","regionRegion C",0.0244378497947577
+"expanded",2,"joint",0,"p99","programProgram B",0.0372958172211824
+"expanded",2,"joint",0,"p99","programProgram C",0.0457838046449625
+"expanded",2,"joint",0,"p99","programProgram D",0.00915494801649147
+"expanded",2,"joint",0,"p99","national_vs",0.0547241080641981
+"expanded",2,"joint",0,"p99","regional_vs",0.00180279267547722
+"expanded",2,"joint",0,"p99","testing_frequencyRepeat",0.0108799618868547
+"expanded",2,"joint",0,"p99","peer_educationYes",0.0129758729655773
+"expanded",2,"joint",0,"p99","counsellingYes",0.0369182265061169
+"expanded",2,"joint",0,"p99","sti_treatmentYes",0.0284420507694898
+"expanded",2,"joint",0,"p99","prepYes",0.00906553763126684
+"expanded",2,"joint",1,"unweighted","A0",0.435036885663418
+"expanded",2,"joint",1,"unweighted","age",0.034656801620171
+"expanded",2,"joint",1,"unweighted","stiYes",0.10624910488664
+"expanded",2,"joint",1,"unweighted","regionRegion B",0.0381758987123043
+"expanded",2,"joint",1,"unweighted","regionRegion C",0.0673747955540381
+"expanded",2,"joint",1,"unweighted","programProgram B",0.179298071751609
+"expanded",2,"joint",1,"unweighted","programProgram C",0.121019179522443
+"expanded",2,"joint",1,"unweighted","programProgram D",0.0690644411864884
+"expanded",2,"joint",1,"unweighted","national_vs",0.00134060762104446
+"expanded",2,"joint",1,"unweighted","regional_vs",0.0299321843170801
+"expanded",2,"joint",1,"unweighted","testing_frequencyRepeat",0.089435416223945
+"expanded",2,"joint",1,"unweighted","peer_educationYes",0.0334636753315583
+"expanded",2,"joint",1,"unweighted","counsellingYes",0.0150089642732821
+"expanded",2,"joint",1,"unweighted","sti_treatmentYes",0.0759343920366201
+"expanded",2,"joint",1,"unweighted","prepYes",0.145024751526356
+"expanded",2,"joint",1,"unweighted","sti_t1Yes",0.473955211935746
+"expanded",2,"joint",1,"unweighted","national_vs_t1",0.00134060762104446
+"expanded",2,"joint",1,"unweighted","regional_vs_t1",0.0299321843170801
+"expanded",2,"joint",1,"unweighted","testing_frequency_t1Repeat",0.0796883693782054
+"expanded",2,"joint",1,"unweighted","peer_education_t1Yes",0.120302122665412
+"expanded",2,"joint",1,"unweighted","counselling_t1Yes",0.0352499935531399
+"expanded",2,"joint",1,"unweighted","sti_treatment_t1Yes",0.227454587804615
+"expanded",2,"joint",1,"unweighted","prep_t1Yes",0.0784186778004119
+"expanded",2,"joint",1,"raw","A0",0.409920033264133
+"expanded",2,"joint",1,"raw","age",0.0334262610757775
+"expanded",2,"joint",1,"raw","stiYes",0.0256042539595894
+"expanded",2,"joint",1,"raw","regionRegion B",0.0110541286490298
+"expanded",2,"joint",1,"raw","regionRegion C",0.0419862577546431
+"expanded",2,"joint",1,"raw","programProgram B",0.0160951076403796
+"expanded",2,"joint",1,"raw","programProgram C",4.60953338697234e-06
+"expanded",2,"joint",1,"raw","programProgram D",0.0132984814152556
+"expanded",2,"joint",1,"raw","national_vs",0.0418278674759524
+"expanded",2,"joint",1,"raw","regional_vs",0.0364442345857211
+"expanded",2,"joint",1,"raw","testing_frequencyRepeat",0.0366246148838328
+"expanded",2,"joint",1,"raw","peer_educationYes",0.0120024755052507
+"expanded",2,"joint",1,"raw","counsellingYes",0.0112369083294508
+"expanded",2,"joint",1,"raw","sti_treatmentYes",0.0196114146212378
+"expanded",2,"joint",1,"raw","prepYes",0.170217986301204
+"expanded",2,"joint",1,"raw","sti_t1Yes",0.0853907253980224
+"expanded",2,"joint",1,"raw","national_vs_t1",0.0418278674759524
+"expanded",2,"joint",1,"raw","regional_vs_t1",0.0364442345857211
+"expanded",2,"joint",1,"raw","testing_frequency_t1Repeat",0.0739508772780565
+"expanded",2,"joint",1,"raw","peer_education_t1Yes",0.0431229847593348
+"expanded",2,"joint",1,"raw","counselling_t1Yes",0.060775580918151
+"expanded",2,"joint",1,"raw","sti_treatment_t1Yes",0.0212681500853406
+"expanded",2,"joint",1,"raw","prep_t1Yes",0.138946421527927
+"expanded",2,"joint",1,"p99","A0",0.411128889835688
+"expanded",2,"joint",1,"p99","age",0.0442553127039419
+"expanded",2,"joint",1,"p99","stiYes",0.047474414946982
+"expanded",2,"joint",1,"p99","regionRegion B",0.020605216765986
+"expanded",2,"joint",1,"p99","regionRegion C",0.0397603824332487
+"expanded",2,"joint",1,"p99","programProgram B",0.0349003328504825
+"expanded",2,"joint",1,"p99","programProgram C",0.0102868704126132
+"expanded",2,"joint",1,"p99","programProgram D",0.010327061811958
+"expanded",2,"joint",1,"p99","national_vs",0.0383150193337918
+"expanded",2,"joint",1,"p99","regional_vs",0.0239508442394785
+"expanded",2,"joint",1,"p99","testing_frequencyRepeat",0.0225423727970821
+"expanded",2,"joint",1,"p99","peer_educationYes",0.00264111940490301
+"expanded",2,"joint",1,"p99","counsellingYes",0.0103189463513553
+"expanded",2,"joint",1,"p99","sti_treatmentYes",0.0184986543270558
+"expanded",2,"joint",1,"p99","prepYes",0.174227770730671
+"expanded",2,"joint",1,"p99","sti_t1Yes",0.0872155622733438
+"expanded",2,"joint",1,"p99","national_vs_t1",0.0383150193337918
+"expanded",2,"joint",1,"p99","regional_vs_t1",0.0239508442394785
+"expanded",2,"joint",1,"p99","testing_frequency_t1Repeat",0.0759149332432603
+"expanded",2,"joint",1,"p99","peer_education_t1Yes",0.0189402608305782
+"expanded",2,"joint",1,"p99","counselling_t1Yes",0.039713864112844
+"expanded",2,"joint",1,"p99","sti_treatment_t1Yes",0.0217808602945136
+"expanded",2,"joint",1,"p99","prep_t1Yes",0.117695453530687
+"expanded",2,"sequential",0,"unweighted","age",0.427842272751508
+"expanded",2,"sequential",0,"unweighted","stiYes",0.1923430931196
+"expanded",2,"sequential",0,"unweighted","regionRegion B",0.206486582389993
+"expanded",2,"sequential",0,"unweighted","regionRegion C",0.127942605162132
+"expanded",2,"sequential",0,"unweighted","programProgram B",0.22894860096186
+"expanded",2,"sequential",0,"unweighted","programProgram C",0.0907301884936403
+"expanded",2,"sequential",0,"unweighted","programProgram D",0.0883007874897988
+"expanded",2,"sequential",0,"unweighted","national_vs",0.0730754900662913
+"expanded",2,"sequential",0,"unweighted","regional_vs",0.128025483363319
+"expanded",2,"sequential",0,"unweighted","testing_frequencyRepeat",0.215173231327331
+"expanded",2,"sequential",0,"unweighted","peer_educationYes",0.106485683580029
+"expanded",2,"sequential",0,"unweighted","counsellingYes",0.114677615306433
+"expanded",2,"sequential",0,"unweighted","sti_treatmentYes",0.0259318461905719
+"expanded",2,"sequential",0,"unweighted","prepYes",0.0053123350064248
+"expanded",2,"sequential",0,"raw","age",0.0277859466360157
+"expanded",2,"sequential",0,"raw","stiYes",0.0276740815751484
+"expanded",2,"sequential",0,"raw","regionRegion B",0.0416041883314058
+"expanded",2,"sequential",0,"raw","regionRegion C",0.0317913985232331
+"expanded",2,"sequential",0,"raw","programProgram B",0.0238479440906465
+"expanded",2,"sequential",0,"raw","programProgram C",0.0420974913192777
+"expanded",2,"sequential",0,"raw","programProgram D",0.0160035996356587
+"expanded",2,"sequential",0,"raw","national_vs",0.0573144934695368
+"expanded",2,"sequential",0,"raw","regional_vs",0.00877231698250173
+"expanded",2,"sequential",0,"raw","testing_frequencyRepeat",0.0225203370945978
+"expanded",2,"sequential",0,"raw","peer_educationYes",0.0199018273679698
+"expanded",2,"sequential",0,"raw","counsellingYes",0.0363277541371815
+"expanded",2,"sequential",0,"raw","sti_treatmentYes",0.0308397794701385
+"expanded",2,"sequential",0,"raw","prepYes",0.000657295851252091
+"expanded",2,"sequential",0,"p99","age",0.00910775225101754
+"expanded",2,"sequential",0,"p99","stiYes",0.0463238708018841
+"expanded",2,"sequential",0,"p99","regionRegion B",0.0251642711896927
+"expanded",2,"sequential",0,"p99","regionRegion C",0.0244378497947577
+"expanded",2,"sequential",0,"p99","programProgram B",0.0372958172211824
+"expanded",2,"sequential",0,"p99","programProgram C",0.0457838046449625
+"expanded",2,"sequential",0,"p99","programProgram D",0.00915494801649147
+"expanded",2,"sequential",0,"p99","national_vs",0.0547241080641981
+"expanded",2,"sequential",0,"p99","regional_vs",0.00180279267547722
+"expanded",2,"sequential",0,"p99","testing_frequencyRepeat",0.0108799618868547
+"expanded",2,"sequential",0,"p99","peer_educationYes",0.0129758729655773
+"expanded",2,"sequential",0,"p99","counsellingYes",0.0369182265061169
+"expanded",2,"sequential",0,"p99","sti_treatmentYes",0.0284420507694898
+"expanded",2,"sequential",0,"p99","prepYes",0.00906553763126684
+"expanded",2,"sequential",1,"unweighted","A0",0.435036885663418
+"expanded",2,"sequential",1,"unweighted","age",0.034656801620171
+"expanded",2,"sequential",1,"unweighted","stiYes",0.10624910488664
+"expanded",2,"sequential",1,"unweighted","regionRegion B",0.0381758987123043
+"expanded",2,"sequential",1,"unweighted","regionRegion C",0.0673747955540381
+"expanded",2,"sequential",1,"unweighted","programProgram B",0.179298071751609
+"expanded",2,"sequential",1,"unweighted","programProgram C",0.121019179522443
+"expanded",2,"sequential",1,"unweighted","programProgram D",0.0690644411864884
+"expanded",2,"sequential",1,"unweighted","national_vs",0.00134060762104446
+"expanded",2,"sequential",1,"unweighted","regional_vs",0.0299321843170801
+"expanded",2,"sequential",1,"unweighted","testing_frequencyRepeat",0.089435416223945
+"expanded",2,"sequential",1,"unweighted","peer_educationYes",0.0334636753315583
+"expanded",2,"sequential",1,"unweighted","counsellingYes",0.0150089642732821
+"expanded",2,"sequential",1,"unweighted","sti_treatmentYes",0.0759343920366201
+"expanded",2,"sequential",1,"unweighted","prepYes",0.145024751526356
+"expanded",2,"sequential",1,"unweighted","sti_t1Yes",0.473955211935746
+"expanded",2,"sequential",1,"unweighted","national_vs_t1",0.00134060762104446
+"expanded",2,"sequential",1,"unweighted","regional_vs_t1",0.0299321843170801
+"expanded",2,"sequential",1,"unweighted","testing_frequency_t1Repeat",0.0796883693782054
+"expanded",2,"sequential",1,"unweighted","peer_education_t1Yes",0.120302122665412
+"expanded",2,"sequential",1,"unweighted","counselling_t1Yes",0.0352499935531399
+"expanded",2,"sequential",1,"unweighted","sti_treatment_t1Yes",0.227454587804615
+"expanded",2,"sequential",1,"unweighted","prep_t1Yes",0.0784186778004119
+"expanded",2,"sequential",1,"raw","A0",0.361790931348146
+"expanded",2,"sequential",1,"raw","age",0.0386845054319177
+"expanded",2,"sequential",1,"raw","stiYes",0.0275438824093204
+"expanded",2,"sequential",1,"raw","regionRegion B",0.012249010001674
+"expanded",2,"sequential",1,"raw","regionRegion C",0.0291356956955128
+"expanded",2,"sequential",1,"raw","programProgram B",0.0424689694795901
+"expanded",2,"sequential",1,"raw","programProgram C",0.0312597402743531
+"expanded",2,"sequential",1,"raw","programProgram D",0.0149083080424433
+"expanded",2,"sequential",1,"raw","national_vs",0.016810758203852
+"expanded",2,"sequential",1,"raw","regional_vs",0.00661969650403104
+"expanded",2,"sequential",1,"raw","testing_frequencyRepeat",0.0118509950940219
+"expanded",2,"sequential",1,"raw","peer_educationYes",0.010829869697947
+"expanded",2,"sequential",1,"raw","counsellingYes",0.0102828960403513
+"expanded",2,"sequential",1,"raw","sti_treatmentYes",0.0404781100882938
+"expanded",2,"sequential",1,"raw","prepYes",0.183221712094269
+"expanded",2,"sequential",1,"raw","sti_t1Yes",0.081484291519873
+"expanded",2,"sequential",1,"raw","national_vs_t1",0.0168107582038552
+"expanded",2,"sequential",1,"raw","regional_vs_t1",0.00661969650403025
+"expanded",2,"sequential",1,"raw","testing_frequency_t1Repeat",0.0864226856675746
+"expanded",2,"sequential",1,"raw","peer_education_t1Yes",0.0683655573147119
+"expanded",2,"sequential",1,"raw","counselling_t1Yes",0.0032081540232519
+"expanded",2,"sequential",1,"raw","sti_treatment_t1Yes",0.0279520971674292
+"expanded",2,"sequential",1,"raw","prep_t1Yes",0.142886274274852
+"expanded",2,"sequential",1,"p99","A0",0.3627988921965
+"expanded",2,"sequential",1,"p99","age",0.0449317682013391
+"expanded",2,"sequential",1,"p99","stiYes",0.0431756916277086
+"expanded",2,"sequential",1,"p99","regionRegion B",0.0168916054946193
+"expanded",2,"sequential",1,"p99","regionRegion C",0.0285568604893757
+"expanded",2,"sequential",1,"p99","programProgram B",0.0536749846419168
+"expanded",2,"sequential",1,"p99","programProgram C",0.0349425192900029
+"expanded",2,"sequential",1,"p99","programProgram D",0.0128476799147781
+"expanded",2,"sequential",1,"p99","national_vs",0.0146038355844489
+"expanded",2,"sequential",1,"p99","regional_vs",0.000548815022223217
+"expanded",2,"sequential",1,"p99","testing_frequencyRepeat",0.0184069331694836
+"expanded",2,"sequential",1,"p99","peer_educationYes",0.0162185756455273
+"expanded",2,"sequential",1,"p99","counsellingYes",0.0213178006928652
+"expanded",2,"sequential",1,"p99","sti_treatmentYes",0.0367861312559568
+"expanded",2,"sequential",1,"p99","prepYes",0.18878120760223
+"expanded",2,"sequential",1,"p99","sti_t1Yes",0.0821547020580132
+"expanded",2,"sequential",1,"p99","national_vs_t1",0.0146038355844489
+"expanded",2,"sequential",1,"p99","regional_vs_t1",0.000548815022223217
+"expanded",2,"sequential",1,"p99","testing_frequency_t1Repeat",0.0892140352323579
+"expanded",2,"sequential",1,"p99","peer_education_t1Yes",0.0812526072885611
+"expanded",2,"sequential",1,"p99","counselling_t1Yes",0.00751875559982017
+"expanded",2,"sequential",1,"p99","sti_treatment_t1Yes",0.0266491459708074
+"expanded",2,"sequential",1,"p99","prep_t1Yes",0.129743968871543

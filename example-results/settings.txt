@@ -1,0 +1,10 @@
+List of 9
+ $ seed      : int 2026
+ $ n         : int 1200
+ $ chains    : int 4
+ $ iterations: int 8000
+ $ burn      : int 3000
+ $ thin      : int 5
+ $ bootstrap : int 500
+ $ cap       : num 0.99
+ $ strict    : logi FALSE

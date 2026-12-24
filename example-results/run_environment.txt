@@ -1,0 +1,6 @@
+Demonstration run environment (selected versions from the supplied session information)
+R 4.5.1 (2025-06-13 ucrt)
+Windows 11 x64
+R2jags 0.8-9
+rjags 4-17
+ggplot2 4.0.0
